@@ -1,0 +1,42 @@
+{
+  "name": "indian-depreciation",
+  "version": "0.1.0",
+  "description": "Indian fixed-asset depreciation in plain JavaScript: Companies Act, 2013 Schedule II (SLM / WDV) and Income-tax block depreciation, with the 180-day rule and additional depreciation. Zero dependencies.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "india",
+    "depreciation",
+    "companies-act",
+    "schedule-ii",
+    "income-tax",
+    "wdv",
+    "slm",
+    "fixed-assets",
+    "accounting",
+    "inr"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DiggerBick9238/indian-depreciation.git"
+  },
+  "homepage": "https://github.com/DiggerBick9238/indian-depreciation#readme",
+  "bugs": {
+    "url": "https://github.com/DiggerBick9238/indian-depreciation/issues"
+  },
+  "author": "Orthic Flow"
+}
